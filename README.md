@@ -33,7 +33,7 @@ backup-versioning-tool/
 ├── .gitignore
 └── README.md
 
-Usage
+##Usage
 
 Create a backup:
 python3 main.py backup <folder>
